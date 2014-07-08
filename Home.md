@@ -1,12 +1,26 @@
-### Related Modules
+## Related Modules
+
+### Virtual DOM Core
 
 * [vtree](https://github.com/Matt-Esch/vtree/) - Virtual DOM data structures.
-* [vdom](https://github.com/Matt-Esch/vdom/) - Virtual DOM diff and patch algorithms.
 * [virtual-hyperscript](https://github.com/Raynos/virtual-hyperscript/) - DSL for creating vtrees.
+
+### Rendering
+
+* [vdom](https://github.com/Matt-Esch/vdom/) - Virtual DOM diff and patch algorithm.
+* [main-loop](https://github.com/Raynos/main-loop/) - Batch virtual DOM changes. Update the virtual tree at most once per request animation frame.
+* [vdom-thunk](https://github.com/Raynos/vdom-thunk/) - Memoise functions returning virtual DOM nodes.
+
+### Events
+
+* [value-event](https://github.com/Raynos/value-event/) - create event handlers that you can embed in a virtual DOM. These event handlers work with both the native DOM and `dom-delegator`.
+* [dom-delegator](https://github.com/Raynos/dom-delegator/) - Embed event handlers on your virtual DOM elements without having to manage adding or removing actual event listeners.
+
+### Parsers / Transformers
+
 * [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/) - Virtualize DOM nodes.
 * [virtual-dom-stringify](https://github.com/alexmingoia/virtual-dom-stringify/) - Transform virtual DOM into HTML.
 * [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
-* [vdom-thunk](https://github.com/Raynos/vdom-thunk/) - Memoise functions returning virtual DOM nodes.
 
 ### Frameworks
 
