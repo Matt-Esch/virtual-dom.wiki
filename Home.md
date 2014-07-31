@@ -18,6 +18,7 @@
 
 ### Parsers / Transformers
 
+* [html-to-vdom](https://github.com/TimBeyer/html-to-vdom) - Converts html string to VDOM.
 * [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/) - Virtualize DOM nodes.
 * [virtual-dom-stringify](https://github.com/alexmingoia/virtual-dom-stringify/) - Transform virtual DOM into HTML.
 * [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
