@@ -10,6 +10,7 @@
 * [vdom](https://github.com/Matt-Esch/vdom/) - Virtual DOM diff and patch algorithm.
 * [main-loop](https://github.com/Raynos/main-loop/) - Batch virtual DOM changes. Update the virtual tree at most once per request animation frame.
 * [vdom-thunk](https://github.com/Raynos/vdom-thunk/) - Memoise functions returning virtual DOM nodes.
+* [html-patcher](https://github.com/azer/html-patcher) - Render HTML templates using virtual-dom
 
 ### Events
 
