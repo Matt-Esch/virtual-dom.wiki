@@ -17,14 +17,24 @@
 * [value-event](https://github.com/Raynos/value-event/) - create event handlers that you can embed in a virtual DOM. These event handlers work with both the native DOM and `dom-delegator`.
 * [dom-delegator](https://github.com/Raynos/dom-delegator/) - Embed event handlers on your virtual DOM elements without having to manage adding or removing actual event listeners.
 
-### Parsers / Transformers
+### HTML to VDOM
 
-* [html-to-vdom](https://github.com/TimBeyer/html-to-vdom) - Converts html string to VDOM.
+* [html-to-vdom](https://github.com/TimBeyer/html-to-vdom)
+* [virtual-html](https://github.com/azer/virtual-html)
+* [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/)
+
+### VDOM to HTML
+
+* [virtual-dom-stringify](https://github.com/alexmingoia/virtual-dom-stringify/)
+
+### DOM to VDOM
+
 * [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/) - Virtualize DOM nodes.
-* [virtual-html](https://github.com/azer/virtual-html) - Converts HTML string to VDOM.
-* [virtual-dom-stringify](https://github.com/alexmingoia/virtual-dom-stringify/) - Transform virtual DOM into HTML.
-* [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
 
 ### Frameworks
 
 * [mercury](https://github.com/Raynos/mercury/) - Modular front-end framework using virtual DOM.
+
+### Others
+
+* [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
