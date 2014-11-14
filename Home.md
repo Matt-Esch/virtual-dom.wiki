@@ -26,6 +26,7 @@
 ### VDOM to HTML
 
 * [virtual-dom-stringify](https://github.com/alexmingoia/virtual-dom-stringify/)
+* [vdom-to-html](https://github.com/nthtran/vdom-to-html)
 
 ### DOM to VDOM
 
