@@ -34,6 +34,7 @@
 
 ### Frameworks
 
+* [cycle](https://github.com/staltz/cycle) - An honestly reactive web application framework using virtual DOM and RxJS.
 * [mercury](https://github.com/Raynos/mercury/) - Modular front-end framework using virtual DOM.
 
 ### Others
