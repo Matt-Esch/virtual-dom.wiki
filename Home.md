@@ -40,3 +40,4 @@
 ### Others
 
 * [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
+ * [vtree-select](https://www.npmjs.com/package/vtree-select) - Select virtual-dom nodes using CSS selectors.
