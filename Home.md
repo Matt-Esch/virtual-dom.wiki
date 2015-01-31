@@ -22,6 +22,7 @@
 * [html-to-vdom](https://github.com/TimBeyer/html-to-vdom)
 * [virtual-html](https://github.com/azer/virtual-html)
 * [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/)
+* [htext-converter](http://crowdecon.com/tools/htext_converter.php) Convert any website's HTML to virtual hyperscript.
 
 ### VDOM to HTML
 
