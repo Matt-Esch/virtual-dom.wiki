@@ -11,6 +11,7 @@
 * [main-loop](https://github.com/Raynos/main-loop/) - Batch virtual DOM changes. Update the virtual tree at most once per request animation frame.
 * [vdom-thunk](https://github.com/Raynos/vdom-thunk/) - Memoise functions returning virtual DOM nodes.
 * [html-patcher](https://github.com/azer/html-patcher) - Render HTML templates using virtual-dom
+* [vdom-live](https://github.com/unframework/vdom-live) - Automatically run virtual DOM rendering (with batching like [main-loop](https://github.com/Raynos/main-loop/)) by detecting page user and AJAX events (via [zone.js](https://github.com/angular/zone.js)).
 
 ### Events
 
