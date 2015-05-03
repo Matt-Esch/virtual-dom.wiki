@@ -25,6 +25,7 @@
 * [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/)
 * [htext-converter](http://crowdecon.com/tools/htext_converter.php) Convert any website's HTML to virtual hyperscript.
 * [html2hyperscript](https://www.npmjs.com/package/html2hyperscript) Convert legacy HTML code to virtual hyperscript, preserving comments and whitespace
+* [vdom-stream](https://github.com/tetsuo/vdom-stream)
 
 ### VDOM to HTML
 
