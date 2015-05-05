@@ -22,7 +22,7 @@
 
 * [html-to-vdom](https://github.com/TimBeyer/html-to-vdom)
 * [virtual-html](https://github.com/azer/virtual-html)
-* [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/)
+* [vdom-virtualize](https://github.com/marcelklehr/vdom-virtualize/) Does not require a parser (uses browser's innerHTML). Best for browser conversion of HTML to VDOM.
 * [htext-converter](http://crowdecon.com/tools/htext_converter.php) Convert any website's HTML to virtual hyperscript.
 * [html2hyperscript](https://www.npmjs.com/package/html2hyperscript) Convert legacy HTML code to virtual hyperscript, preserving comments and whitespace
 * [vdom-stream](https://github.com/tetsuo/vdom-stream)
