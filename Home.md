@@ -43,6 +43,7 @@
 * [angular-virtual-dom](https://github.com/teropa/angular-virtual-dom) - An experimental virtual DOM based view renderer for AngularJS
 * [plastiq](https://github.com/featurist/plastiq) - A small and beautiful front-end framework with routing.
 * [trifl](http://algesten.github.io/trifl/) - Views as function with routing and unidirectional data flow.
+* [Dominator](https://github.com/dubiousdavid/dominator) - [ClojureScript](https://github.com/clojure/clojurescript) FRP framework inspired by [Elm](http://elm-lang.org).
 
 ### Others
 
