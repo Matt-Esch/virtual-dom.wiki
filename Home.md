@@ -40,6 +40,7 @@
 
 * [Zorium](https://zorium.org/) - A CoffeeScript Web Framework
 * [cycle](https://github.com/staltz/cycle) - An honestly reactive web application framework using virtual DOM and RxJS.
+* [mach-react](https://github.com/rolandpoulter/mach-react) - Fast, and tiny react implementation using virtual-dom. (Experimental)
 * [mercury](https://github.com/Raynos/mercury/) - Modular front-end framework using virtual DOM.
 * [angular-virtual-dom](https://github.com/teropa/angular-virtual-dom) - An experimental virtual DOM based view renderer for AngularJS
 * [plastiq](https://github.com/featurist/plastiq) - A small and beautiful front-end framework with routing.
