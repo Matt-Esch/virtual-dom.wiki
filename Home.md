@@ -50,6 +50,7 @@
 
 ### Others
 
+* [chai-virtual-dom](https://github.com/staltz/chai-virtual-dom) - Chai assertion helpers to test virtual-dom elements.
 * [hyperscript-helpers](https://github.com/ohanhi/hyperscript-helpers) - elm-html inspired helpers for writing hyperscript or virtual-hyperscript.
 * [jsx-transform](https://github.com/alexmingoia/jsx-transform/) - JSX transpiler compatible with `virtual-hyperscript`.
 * [vtree-select](https://www.npmjs.com/package/vtree-select) - Select virtual-dom nodes using CSS selectors.
