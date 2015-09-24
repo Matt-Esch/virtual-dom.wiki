@@ -26,6 +26,7 @@
 * [htext-converter](http://crowdecon.com/tools/htext_converter.php) Convert any website's HTML to virtual hyperscript.
 * [html2hyperscript](https://www.npmjs.com/package/html2hyperscript) Convert legacy HTML code to virtual hyperscript, preserving comments and whitespace
 * [vdom-parser](https://github.com/bitinn/vdom-parser) Lightweight html to vdom module, fully tested, designed for progressive enhancement
+* [dom2hscript](https://github.com/AkeemMcLennon/dom2hscript) - Frontend library for parsing HTML into hyperscript using the browser's built in parser.
 
 ### VDOM to HTML
 
